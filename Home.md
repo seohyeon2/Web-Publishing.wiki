@@ -10,4 +10,4 @@
 
 ## 📝 개발 일지 &nbsp; (A development log)
 
-### [Day 01 - 2021/03/26/Fri](https://github.com/seohyeon2/seohyeon2.github.io/wiki/Day01)
+### [Day 01 - 2021/05/24/Mon](https://github.com/seohyeon2/My-Travel-Web/wiki/Day01)
