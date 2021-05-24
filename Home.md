@@ -1,6 +1,6 @@
 <br>
 
-# My Travel Web 개발 일지 &nbsp; (A development log for My Travel Web)
+# My Travel Web 개발 일지 &nbsp; (A development log)
 
 <br>
 
