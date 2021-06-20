@@ -10,4 +10,4 @@
 
 ## 📝 개념 정리 &nbsp; (Study note)
 
-### [HTML/CSS 시작하기](https://github.com/seohyeon2/My-Travel-Web/wiki/Day01)
+### [HTML/CSS 시작하기](https://github.com/seohyeon2/My-Travel-Web/wiki/Chap01)
