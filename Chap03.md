@@ -252,8 +252,6 @@ p {
 
 #### \<span\>
 * 인라인 요소(inline-element)들을 하나로 묶을 때 사용
-* 종류 : Serif, Sans-Serif, Monospace, Cursive, Fantasy 
-* 참고할만한 폰트 사이트 : [구글폰트 사이트](https://fonts.google.com)
 
 ```
 <style>
